@@ -18,3 +18,5 @@ Read how VoCat Eyes works, and play with it in your browser, on the
 
 Code: MIT, see [LICENSE](LICENSE). The 3D enclosure model in `vocat-eyes/assets/3d/` comes from
 Espressif (ESP-College on OSHWHub) and stays under GPL-3.0.
+
+[The original github.com remote repo](https://github.com/velxio/cute-desktop-robot)
